@@ -1,0 +1,53 @@
+.query-input-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Center the input box vertically */
+}
+
+.input-wrapper {
+    position: relative;
+    width: 400px; /* Adjust the width of the input box */
+}
+
+.query-input {
+    width: 100%;
+    padding: 12px 50px 12px 15px; /* Add padding to make space for the button */
+    border: 1px solid #ccc;
+    border-radius: 25px; /* Rounded corners */
+    font-size: 16px;
+    outline: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.query-input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.send-button {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    width: 35px;
+    height: 35px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 50%; /* Circular button */
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.send-button:hover {
+    background-color: #0056b3;
+}
+
+.send-button:active {
+    background-color: #003f8a;
+}

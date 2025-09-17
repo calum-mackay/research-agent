@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Full viewport height */
+}
+
+.App {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%; /* Full height of the viewport */
+    width: 100%; /* Full width of the viewport */
+}
+
+.centered-container {
+    display: flex;
+    flex-direction: column; /* Stack the title and input vertically */
+    align-items: center; /* Center horizontally */
+    text-align: center;
+}
+
+h1 {
+    margin: 0 0 20px 0; /* Add spacing below the title */
+    font-size: 24px; /* Adjust font size for better visibility */
+    color: #333;
+}
+
+.query-input-container {
+    display: flex;
+    align-items: center; /* Align input and button vertically */
+    width: 100%; /* Ensure it takes up the full width of the container */
+    max-width: 400px; /* Limit the width of the input box and button */
+    position: relative;
+}
+
+input[type="text"] {
+    width: 100%; /* Take up all available space */
+    padding: 10px 50px 10px 15px; /* Add padding to make space for the button */
+    border: 1px solid #ccc;
+    border-radius: 25px; /* Rounded corners */
+    font-size: 16px;
+    box-sizing: border-box; /* Include padding in width/height calculations */
+}
+
+button {
+    position: absolute;
+    right: 10px; /* Align the button to the right inside the input box */
+    top: 50%;
+    transform: translateY(-50%); /* Center the button vertically */
+    width: 35px;
+    height: 35px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 50%; /* Circular button */
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+button:active {
+    background-color: #003f8a;
+}
+
+/* Media query for smaller screens */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 20px; /* Reduce font size for smaller screens */
+        margin-bottom: 15px; /* Adjust spacing below the title */
+    }
+
+    .query-input-container {
+        max-width: 90%; /* Shrink the input box on smaller screens */
+    }
+}
